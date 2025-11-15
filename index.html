@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blob Storage Static Web App</title>
+    <style>
+      :root {
+        --bg-start: #f5f8ff;
+        --bg-end: #ffffff;
+        --primary-1: #0066ff;
+        --primary-2: #00b3ff;
+        --card-bg: #ffffff;
+        --muted: #6b7280;
+        --text: #111827;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial;
+        background: linear-gradient(180deg, var(--bg-start), var(--bg-end));
+        color: var(--text);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      header {
+        background: linear-gradient(90deg, var(--primary-1), var(--primary-2));
+        color: #fff;
+        padding: 1.5rem 1rem;
+        text-align: center;
+        box-shadow: 0 4px 18px rgba(2, 6, 23, 0.08);
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 1.25rem;
+        letter-spacing: -0.2px;
+      }
+
+      main {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 900px;
+        background: var(--card-bg);
+        border-radius: 12px;
+        padding: 1.5rem;
+        box-shadow: 0 8px 32px rgba(13, 38, 76, 0.06);
+        border: 1px solid rgba(15, 23, 42, 0.04);
+      }
+
+      .lead {
+        margin: 0 0 1rem 0;
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #374151;
+      }
+
+      .meta {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      footer {
+        text-align: center;
+        padding: 0.9rem 1rem;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      .badge {
+        display: inline-block;
+        background: rgba(0, 99, 255, 0.08);
+        color: var(--primary-1);
+        padding: 0.25rem 0.6rem;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 0.8rem;
+      }
+
+      @media (min-width: 720px) {
+        header h1 {
+          font-size: 1.6rem;
+        }
+        .container {
+          padding: 2rem;
+        }
+        .lead {
+          font-size: 1.05rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to Blob Storage Static Web App!</h1>
+    </header>
+    <main>
+      <div class="container" role="main">
+        <p class="lead">
+          This is the home page of your static web application hosted on Azure
+          Blob Storage.
+        </p>
+        <div class="meta">
+          <span class="badge">Static site</span>
+          <span>Hosted in Azure Blob Storage</span>
+        </div>
+      </div>
+    </main>
+    <footer>Author: Nguyễn Quốc Đạt</footer>
+  </body>
+</html>

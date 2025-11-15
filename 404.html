@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 - Not Found!</title>
+    <style>
+      :root {
+        --bg1: #f5f7fa;
+        --bg2: #c3cfe2;
+        --card-bg: #ffffff;
+        --muted: #6b7280;
+        --accent1: #667eea;
+        --accent2: #764ba2;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial;
+        background: linear-gradient(135deg, var(--bg1) 0%, var(--bg2) 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #222;
+      }
+
+      header {
+        position: absolute;
+        top: 18px;
+        left: 18px;
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 0.9rem;
+        padding: 8px 12px;
+        border-radius: 10px;
+        background: rgba(0, 0, 0, 0.12);
+        color: #fff;
+        letter-spacing: 0.2px;
+      }
+
+      .container {
+        background: var(--card-bg);
+        max-width: 640px;
+        width: 90%;
+        padding: 32px;
+        border-radius: 14px;
+        box-shadow: 0 12px 30px rgba(16, 24, 40, 0.12);
+        text-align: center;
+      }
+
+      .code {
+        display: inline-block;
+        font-weight: 700;
+        font-size: 3.2rem;
+        margin-bottom: 8px;
+
+        background-image: linear-gradient(
+          90deg,
+          var(--accent1),
+          var(--accent2)
+        );
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+
+      h2 {
+        margin: 0 0 8px 0;
+        font-size: 1.75rem;
+        color: #1f2937;
+      }
+
+      /* #title-404 {
+        --404-accent1: #ff5858;
+        --404-accent2: #f09819;
+        background-image: linear-gradient(
+          90deg,
+          var(--404-accent1),
+          var(--404-accent2)
+        );
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      } */
+
+      p {
+        margin: 0 0 18px 0;
+        color: var(--muted);
+      }
+
+      .actions {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        display: inline-block;
+        text-decoration: none;
+        padding: 10px 16px;
+        border-radius: 10px;
+        font-weight: 600;
+        transition: transform 0.14s ease, box-shadow 0.14s ease;
+      }
+
+      .btn-primary {
+        background: linear-gradient(90deg, var(--accent1), var(--accent2));
+        color: #fff;
+        box-shadow: 0 10px 22px rgba(102, 126, 234, 0.18);
+      }
+
+      .btn-ghost {
+        background: transparent;
+        color: #374151;
+        border: 1px solid rgba(55, 65, 81, 0.08);
+      }
+
+      .btn:hover {
+        transform: translateY(-3px);
+      }
+      .btn:active {
+        transform: translateY(-1px);
+      }
+
+      footer {
+        position: fixed;
+        bottom: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 0.82rem;
+        color: #fff;
+        background: rgba(0, 0, 0, 0.14);
+        padding: 6px 10px;
+        border-radius: 8px;
+      }
+
+      @media (max-width: 420px) {
+        .code {
+          font-size: 2.6rem;
+        }
+        .container {
+          padding: 22px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Blob Storage Static Web App</h1>
+    </header>
+
+    <main>
+      <div class="container" role="main" aria-labelledby="title-404">
+        <div class="code" aria-hidden="true">404</div>
+        <h2 id="title-404">Page Not Found</h2>
+        <p>The page you are looking for does not exist or has been moved.</p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="/" title="Go back home">Go home</a>
+          <a
+            class="btn btn-ghost"
+            href="javascript:history.back()"
+            title="Go back"
+            >Go back</a
+          >
+        </div>
+      </div>
+    </main>
+
+    <footer>Author: Nguyễn Quốc Đạt</footer>
+  </body>
+</html>
